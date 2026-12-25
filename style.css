@@ -1,0 +1,161 @@
+html{
+    --theme-color:#f4acb7;
+    --cream: #fffaf8;
+    --deep-pink: #b84d78;
+    --ink:#49333d;
+    --shadow: 0 18px 55px rgba(137, 65, 94, .11);
+     background: radial-gradient(
+    ellipse at 50% 45%,
+    #ffeaf0 0%,
+    var(--cream) 90% );
+}
+body{
+    color: var(--ink);
+}
+*{
+    margin-bottom: 10px;
+    padding: 0;
+    font-family: "DM sans", sans-serif;
+    box-sizing: border-box;
+}
+
+/*ESPACE SUPERIEUR DE LA PAGE */
+
+.titresurimg{
+    position: relative;
+    overflow: hidden;
+}
+.titre{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -0.15em;
+    text-align: center;
+    font-family: "Bodoni Moda", serif;
+    font-size: min(50vw,450px);
+    line-height:0.8;
+    color:#fff1ef ;
+}
+
+img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 2px;
+    margin-bottom: 0;
+
+}
+.header{
+    text-align: center;
+    position: fixed;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 95%;
+    z-index: 100;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between ;
+/* tiré de https://css.glass */
+    background: rgba(53, 49, 49, 0.11);
+    border-radius: 22px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5.1px);
+    -webkit-backdrop-filter: blur(5.1px);
+}
+
+.navbar{
+    text-align: right;
+}
+
+.logo{
+    color: var(--cream);
+    font-weight: bold;
+}
+.navbar a{
+    color: var(--cream);
+    font-size: 15px;
+    text-decoration:none;
+    margin-right: 20px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    border-bottom: 2px solid var(--cream);
+}
+
+/*CORPS DE LA PAGE*/
+
+.sur-titre, footer{
+    color: var(--theme-color);
+    text-align: center;
+    margin: 100px 0 12px;
+    text-transform: uppercase;
+    letter-spacing: .19em;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+main h1{
+    text-align: center;
+    color: var(--ink);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 65px;
+    font-weight: 700;
+    line-height: 1.18;
+    margin-bottom: 100px;
+}
+
+.box{
+    max-width: 1000px; 
+    margin: 0 auto;
+    margin-bottom: 170px;
+    padding: clamp(28px, 6vw, 62px);
+    border: 1px solid rgba(184,77,120,.2); 
+    border-radius: 5px 26px 5px 26px; 
+    background: #fffdfa; 
+    box-shadow: var(--shadow); 
+    position: relative; 
+}
+
+.box h2{
+    text-align: left;
+    color: var(--ink);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.18;
+    margin-bottom: 40px;
+}
+
+.box h2 em{
+    color: var(--deep-pink); 
+    font-family: "Playfair Display", serif; 
+    font-style: italic; 
+}
+
+.box p {
+    font-family: "DM sans", sans-serif;
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.box .note-pied{
+    text-align: center;
+    margin: 18px 0 0;
+    letter-spacing: .04em;
+    color: #b197a2;
+    font-size: 13px;
+
+}
+
+.cv{
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(73, 51, 61, 0.15);
+}
