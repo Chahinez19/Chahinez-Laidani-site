@@ -68,11 +68,11 @@ img{
 }
 
 .logo{
-    color: var(--ink);
+    color: var(--deep-pink);
     font-weight: bold;
 }
 .navbar a{
-    color: var(--ink);
+    color: var(--deep-pink);
     font-size: 15px;
     text-decoration:none;
     margin-right: 20px;
