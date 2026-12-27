@@ -19,7 +19,6 @@ body{
     box-sizing: border-box;
 }
 
-/*ESPACE SUPERIEUR DE LA PAGE */
 
 .titresurimg{
     position: relative;
@@ -85,7 +84,6 @@ img{
     border-bottom: 2px solid var(--cream);
 }
 
-/*CORPS DE LA PAGE*/
 
 .sur-titre, footer{
     color: var(--theme-color);
